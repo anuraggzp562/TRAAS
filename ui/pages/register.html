@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+<title>TRAAS Register</title>
+
+<link
+    rel="stylesheet"
+    href="../css/style.css">
+
+
+</head>
+
+<body>
+
+<div class="login-container">
+
+<div class="login-card">
+
+    <h1>Create Account</h1>
+
+    <input
+        type="text"
+        id="fullName"
+        placeholder="Full Name">
+
+    <input
+        type="email"
+        id="email"
+        placeholder="Email Address">
+
+    <input
+        type="password"
+        id="password"
+        placeholder="Password">
+
+    <select
+        id="role"
+        onchange="toggleDepartment()">
+
+        <option value="trainer">
+            Trainer
+        </option>
+
+        <option value="admin">
+            Admin
+        </option>
+
+    </select>
+
+    <select id="designation">
+
+        <option value="">
+            Select Designation
+        </option>
+
+        <option value="Product Trainer">
+            Product Trainer
+        </option>
+
+        <option value="Senior Product Trainer">
+            Senior Product Trainer
+        </option>
+
+        <option value="Soft Skills Trainer">
+            Soft Skills Trainer
+        </option>
+
+        <option value="Manager">
+            Manager
+        </option>
+
+    </select>
+
+    <div id="departmentSection">
+
+        <select id="department">
+
+            <option value="">
+                Select Department
+            </option>
+
+            <option value="IST">
+                IST
+            </option>
+
+            <option value="IPT">
+                IPT
+            </option>
+
+            <option value="FST">
+                FST
+            </option>
+
+            <option value="FPT">
+                FPT
+            </option>
+
+            <option value="CST">
+                CST
+            </option>
+
+            <option value="CSE">
+                CSE
+            </option>
+
+        </select>
+
+    </div>
+
+    <button onclick="registerUser()">
+        Register
+    </button>
+
+    <p id="message"></p>
+
+    <br>
+
+    <a href="login.html">
+        Already have account?
+    </a>
+
+</div>
+
+</div>
+
+<script src="../js/auth.js"></script>
+
+<script>
+
+function toggleDepartment(){
+
+    const role =
+        document.getElementById("role").value;
+
+    const departmentSection =
+        document.getElementById(
+            "departmentSection"
+        );
+
+    if(role === "admin"){
+
+        departmentSection.style.display =
+            "none";
+
+    }else{
+
+        departmentSection.style.display =
+            "block";
+    }
+}
+
+toggleDepartment();
+
+</script>
+
+</body>
+
+</html>

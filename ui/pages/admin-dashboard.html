@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>TRAAS Admin Dashboard</title>
+
+    <link
+        rel="stylesheet"
+        href="../css/style.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <header>
+
+            <h1>
+                TRAAS Admin Dashboard
+            </h1>
+
+            <h3>
+                Welcome, Debabrat Bordoloi
+            </h3>
+
+            <button onclick="logout()">
+                Logout
+            </button>
+
+        </header>
+
+        <hr>
+
+        <section class="kpi-section">
+
+            <div class="card">
+
+                <h3>Total Trainers</h3>
+
+                <h2 id="totalTrainers">
+                    12
+                </h2>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Active Batches</h3>
+
+                <h2 id="activeBatches">
+                    8
+                </h2>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Completed Batches</h3>
+
+                <h2 id="completedBatches">
+                    45
+                </h2>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Average Pass %</h3>
+
+                <h2 id="avgPass">
+                    82%
+                </h2>
+
+            </div>
+
+        </section>
+
+        <hr>
+
+        <section>
+
+            <h2>
+                Quick Actions
+            </h2>
+
+            <button>
+                Manage Trainers
+            </button>
+
+            <button>
+                Manage Batches
+            </button>
+
+            <button>
+                View Reports
+            </button>
+
+        </section>
+
+        <hr>
+
+        <section>
+
+            <h2>
+                Department Performance
+            </h2>
+
+            <canvas id="departmentChart">
+            </canvas>
+
+        </section>
+
+        <hr>
+
+        <section>
+
+            <h2>
+                Trainer Utilization
+            </h2>
+
+            <canvas id="trainerChart">
+            </canvas>
+
+        </section>
+
+        <hr>
+
+        <section>
+
+            <h2>
+                Recent Activity
+            </h2>
+
+            <ul>
+
+                <li>
+                    Batch CST-001 completed
+                </li>
+
+                <li>
+                    New batch IPT-015 assigned
+                </li>
+
+                <li>
+                    Trainer Rahul marked Available
+                </li>
+
+            </ul>
+
+        </section>
+
+    </div>
+
+    <script src="../js/auth.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>TRAAS Login</title>
+
+    <link
+        rel="stylesheet"
+        href="../css/style.css">
+
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="login-card">
+
+            <h1>TRAAS Login</h1>
+
+            <p class="subtitle">
+                Training Resource Analytics & Allocation System
+            </p>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email Address"
+                required>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Password"
+                required>
+
+            <button onclick="login()">
+                Login
+            </button>
+
+            <p id="errorMsg"></p>
+
+            <br>
+
+            <a href="../pages/register.html">
+                Create New Account
+            </a>
+
+        </div>
+
+    </div>
+
+    <script src="../js/auth.js"></script>
+
+</body>
+
+</html>
+

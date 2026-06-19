@@ -1,0 +1,263 @@
+TRAAS v2 Architecture
+TRAAS
+│
+├── database
+│   ├── schema.sql
+│   ├── sample-data.sql
+│   └── queries.sql
+│
+├── docs
+│   ├── requirements.md
+│   ├── data-model.md
+│   └── analytics-metrics.md
+│
+├── reports
+│   ├── monthly-report.html
+│   ├── trainer-report.html
+│   └── department-report.html
+│
+├── ui
+│   │
+│   ├── assets
+│   │   ├── images
+│   │   └── icons
+│   │
+│   ├── css
+│   │   ├── style.css
+│   │   ├── dashboard.css
+│   │   └── analytics.css
+│   │
+│   ├── js
+│   │   ├── auth.js
+│   │   ├── trainer.js
+│   │   ├── batch.js
+│   │   ├── analytics.js
+│   │   ├── reports.js
+│   │   └── data.js
+│   │
+│   ├── pages
+│   │   ├── login.html
+│   │   ├── register.html
+│   │   ├── admin-dashboard.html
+│   │   ├── trainer-dashboard.html
+│   │   ├── trainers.html
+│   │   ├── batches.html
+│   │   ├── analytics.html
+│   │   └── reports.html
+│   │
+│   └── index.html
+│
+└── README.md
+New TRAAS Objective
+
+Instead of:
+
+Trainer Management System
+
+we become:
+
+Training Resource Analytics & Allocation System
+Core Modules
+Module 1
+Authentication
+
+Already completed.
+
+Admin Login
+Trainer Login
+Registration
+Role-Based Access
+
+Status:
+
+✅ Done
+Module 2
+Trainer Management
+
+Admin can:
+
+Add Trainer
+Update Trainer
+Delete Trainer
+View Trainer
+
+Trainer fields:
+
+Trainer ID
+Trainer Name
+Specialization
+
+IST
+IPT
+FST
+FPT
+CST
+CSE
+
+Status
+
+Available
+Busy
+On Leave
+Module 3
+Batch Management
+
+Batch fields:
+
+Batch ID
+Department
+Sub Department
+Start Date
+End Date
+Trainer Assigned
+Batch Size
+Status
+
+Example:
+
+CST-001
+
+Department:
+Customer Support Training
+
+Trainer:
+Annu Verma
+
+Batch Size:
+27
+Module 4
+Allocation Engine
+
+This becomes your first analytics feature.
+
+Logic:
+
+New Batch Arrives
+
+↓
+
+Find Trainers
+
+↓
+
+Filter by Department
+
+↓
+
+Filter by Availability
+
+↓
+
+Sort by Workload
+
+↓
+
+Suggest Trainer
+
+Output:
+
+Recommended Trainer:
+Jitendra Kumar
+Data Analyst Part Starts Here
+Module 5
+KPI Dashboard
+
+Admin Dashboard
+
+Cards:
+
+Total Trainers
+
+Active Batches
+
+Completed Batches
+
+Trainer Utilization %
+
+Average Pass %
+
+Average Attendance %
+Module 6
+Trainer Analytics
+
+Charts
+
+Hours Delivered
+
+Batches Conducted
+
+Pass Percentage
+
+Attendance %
+
+Assessment Score
+
+Chart.js
+
+Bar Chart
+
+Pie Chart
+
+Line Chart
+Module 7
+Department Analytics
+
+Compare:
+
+IST
+
+IPT
+
+FST
+
+FPT
+
+CST
+
+CSE
+
+Metrics:
+
+Pass %
+
+Attendance %
+
+Completion Rate
+Module 8
+Trend Analysis
+
+Monthly
+
+January
+
+February
+
+March
+
+Questions:
+
+Which month had highest pass %?
+
+Which trainer handled most batches?
+
+Which department improved?
+Module 9
+Reporting Module
+
+Generate:
+
+Trainer Report
+
+Monthly Report
+
+Department Report
+
+Export:
+
+CSV
+
+Excel
+
+Later:
+
+PDF

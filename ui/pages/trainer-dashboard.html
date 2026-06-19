@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>TRAAS Trainer Dashboard</title>
+
+    <link
+        rel="stylesheet"
+        href="../css/style.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <header>
+
+            <h1>
+                TRAAS Trainer Dashboard
+            </h1>
+
+            <h3 id="trainerName">
+                Welcome Trainer
+            </h3>
+
+            <button onclick="logout()">
+                Logout
+            </button>
+
+        </header>
+
+        <hr>
+
+        <section class="kpi-section">
+
+            <div class="card">
+
+                <h3>
+                    Assigned Batches
+                </h3>
+
+                <h2>
+                    4
+                </h2>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+                    Training Hours
+                </h3>
+
+                <h2>
+                    56
+                </h2>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+                    Pass Percentage
+                </h3>
+
+                <h2>
+                    84%
+                </h2>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+                    Attendance
+                </h3>
+
+                <h2>
+                    92%
+                </h2>
+
+            </div>
+
+        </section>
+
+        <hr>
+
+        <section>
+
+            <h2>
+                My Assigned Batches
+            </h2>
+
+            <table border="1">
+
+                <tr>
+
+                    <th>
+                        Batch ID
+                    </th>
+
+                    <th>
+                        Department
+                    </th>
+
+                    <th>
+                        Start Date
+                    </th>
+
+                    <th>
+                        End Date
+                    </th>
+
+                    <th>
+                        Status
+                    </th>
+
+                </tr>
+
+                <tr>
+
+                    <td>
+                        CST-001
+                    </td>
+
+                    <td>
+                        CST
+                    </td>
+
+                    <td>
+                        01-Jun-2026
+                    </td>
+
+                    <td>
+                        14-Jun-2026
+                    </td>
+
+                    <td>
+                        Completed
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>
+                        IPT-015
+                    </td>
+
+                    <td>
+                        IPT
+                    </td>
+
+                    <td>
+                        20-Jun-2026
+                    </td>
+
+                    <td>
+                        03-Jul-2026
+                    </td>
+
+                    <td>
+                        Active
+                    </td>
+
+                </tr>
+
+            </table>
+
+        </section>
+
+        <hr>
+
+        <section>
+
+            <h2>
+                Performance Summary
+            </h2>
+
+            <ul>
+
+                <li>
+                    Average Assessment Score: 81%
+                </li>
+
+                <li>
+                    Batch Completion Rate: 100%
+                </li>
+
+                <li>
+                    Trainee Attendance Rate: 92%
+                </li>
+
+                <li>
+                    Overall Pass Rate: 84%
+                </li>
+
+            </ul>
+
+        </section>
+
+        <hr>
+
+        <section>
+
+            <h2>
+                Recent Activity
+            </h2>
+
+            <ul>
+
+                <li>
+                    Completed Batch CST-001
+                </li>
+
+                <li>
+                    Assigned Batch IPT-015
+                </li>
+
+                <li>
+                    Assessment Results Uploaded
+                </li>
+
+            </ul>
+
+        </section>
+
+    </div>
+
+    <script src="../js/auth.js"></script>
+
+    <script>
+
+        const user =
+            JSON.parse(
+                localStorage.getItem(
+                    "loggedInUser"
+                )
+            );
+
+        if(user){
+
+            document.getElementById(
+                "trainerName"
+            ).textContent =
+                "Welcome, " +
+                user.fullName;
+        }
+
+    </script>
+
+</body>
+
+</html>
